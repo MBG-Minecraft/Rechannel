@@ -40,7 +40,7 @@ configurations {
 
 dependencies {
 	// DAVE is Discord Audio Video Engine. Required for voice support in JDA.
-	shadow("club.minnced:jdave-api:0.1.8")
+	shadow("club.minnced:jdave-api:0.1.9")
 
 	// Compiled natives for libdave for the specified platform
 	shadow("club.minnced:jdave-native-linux-x86-64:0.1.8")
