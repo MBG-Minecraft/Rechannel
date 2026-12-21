@@ -45,7 +45,7 @@ dependencies {
 	// Compiled natives for libdave for the specified platform
 	shadow("club.minnced:jdave-native-linux-x86-64:0.1.9")
 	shadow("club.minnced:jdave-native-linux-aarch64:0.1.9")
-	shadow("club.minnced:jdave-native-win-x86-64:0.1.8")
+	shadow("club.minnced:jdave-native-win-x86-64:0.1.9")
 	shadow("club.minnced:jdave-native-darwin:0.1.9")
 
 	shadow "org.jetbrains.kotlin:kotlin-stdlib:${project.kotlin_version}"
